@@ -3,7 +3,7 @@ const pptxgen = require("pptxgenjs");
 const pres = new pptxgen();
 pres.layout = "LAYOUT_16x9";
 pres.author  = "Primers Corporation";
-pres.title   = "PrimeLink — Community Risk Intelligence Network";
+pres.title   = "PrimeLink: Community Risk Intelligence Network";
 
 // ─── Palette ──────────────────────────────────────────────────────────────────
 const C = {
@@ -82,7 +82,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 }
 
-// ─── SLIDE 1 — Cover ──────────────────────────────────────────────────────────
+// ─── SLIDE 1 - Cover ──────────────────────────────────────────────────────────
 (function cover() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -101,7 +101,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
     });
   }
 
-  // Logo mark — hexagonal square
+  // Logo mark - hexagonal square
   sl.addShape(pres.shapes.RECTANGLE, {
     x: 0.5, y: 1.35, w: 0.7, h: 0.7,
     fill: { color: C.green },
@@ -162,7 +162,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
 
   // Description
   sl.addText(
-    "Real-time intelligence across five sectors — enabling proactive intervention before community crises escalate.",
+    "Real-time risk scores across five sectors, so agencies can step in before a community crisis escalates.",
     {
       x: 0.5, y: 4.08, w: 7.5, h: 0.5,
       fontSize: 13, color: C.sub, fontFace: "Calibri",
@@ -171,14 +171,14 @@ function bigStat(slide, value, label, x, y, valueColor) {
   );
 
   // Footer
-  sl.addText("PRIMERS CORPORATION  —  NIGERIA  —  2026", {
+  sl.addText("PRIMERS CORPORATION  ·  NIGERIA  ·  2026", {
     x: 0.5, y: 5.2, w: 9, h: 0.2,
     fontSize: 8, color: C.muted, bold: true, charSpacing: 1.2,
     fontFace: "Calibri", margin: 0,
   });
 })();
 
-// ─── SLIDE 2 — The Problem ─────────────────────────────────────────────────────
+// ─── SLIDE 2 - The Problem ─────────────────────────────────────────────────────
 (function problem() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -230,7 +230,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 3 — The Cascade ────────────────────────────────────────────────────
+// ─── SLIDE 3 - The Cascade ────────────────────────────────────────────────────
 (function cascade() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -292,13 +292,13 @@ function bigStat(slide, value, label, x, y, valueColor) {
     x: 0.5, y: 4.65, w: 0.06, h: 0.62,
     fill: { color: C.green }, line: { color: C.green, width: 0 },
   });
-  sl.addText("PrimeLink detects Stage 01 and models the full cascade — giving operators a 2–4 week intervention window before Stage 04 materialises.", {
+  sl.addText("PrimeLink detects Stage 01 and models the full cascade, which gives operators a 2–4 week window to intervene before Stage 04.", {
     x: 0.78, y: 4.76, w: 8.8, h: 0.4,
     fontSize: 11, color: C.white, fontFace: "Calibri", italic: true, margin: 0,
   });
 })();
 
-// ─── SLIDE 4 — The Solution ───────────────────────────────────────────────────
+// ─── SLIDE 4 - The Solution ───────────────────────────────────────────────────
 (function solution() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -307,10 +307,10 @@ function bigStat(slide, value, label, x, y, valueColor) {
   titleBlock(sl, "A unified intelligence layer for every Nigerian community.", null, 0.5, 0.65, 9);
 
   const caps = [
-    { title: "Cross-Sector Risk Engine",       body: "Correlates five sectors in real time. When environment degrades, the engine propagates weighted deltas downstream — agriculture, finance, health — before each sector's own sensors flag the shift.", col: C.green  },
+    { title: "Cross-Sector Risk Engine",       body: "Correlates five sectors in real time. When environment degrades, the engine propagates weighted deltas downstream - agriculture, finance, health - before each sector's own sensors flag the shift.", col: C.green  },
     { title: "Parametric Insurance Trigger",   body: "When the Finance Risk Index drops below a configurable threshold, the platform automatically logs a disbursement event. No claims adjuster. No forms. Payouts execute on verified data.", col: C.blue   },
     { title: "127-Sensor IoT Simulator",       body: "Production-grade sensor network simulation: random walk with mean reversion, per-community baselines, 3-second tick rate. Ready to replace with physical hardware on day one of deployment.", col: C.amber  },
-    { title: "Community Risk Index",           body: "One composite 0–100 score per LGA, updated every 3 seconds. Color-coded status: Optimal / Stable / Moderate / Elevated / Critical. Readable by any stakeholder — from field officer to minister.", col: C.purple },
+    { title: "Community Risk Index",           body: "One composite 0–100 score per LGA, updated every 3 seconds. Color-coded status: Optimal / Stable / Moderate / Elevated / Critical. Readable by any stakeholder - from field officer to minister.", col: C.purple },
   ];
 
   caps.forEach((c, i) => {
@@ -339,13 +339,13 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 5 — Five Sectors ───────────────────────────────────────────────────
+// ─── SLIDE 5 - Five Sectors ───────────────────────────────────────────────────
 (function sectors() {
   const sl = pres.addSlide();
   bgFill(sl);
 
   sectionLabel(sl, "FIVE-SECTOR COVERAGE", 0.5, 0.35);
-  titleBlock(sl, "Built for every judge. Relevant to every stakeholder.", "Each sector is a full data domain — not a secondary feature.", 0.5, 0.65, 9);
+  titleBlock(sl, "Five sectors, five sets of buyers.", "Each sector has its own data, scores and alerts.", 0.5, 0.65, 9);
 
   const data = [
     { key: "Environment",   unit: "Soil / Air / Water",       detail: "pH levels, moisture content, air quality index, water contamination flags. Root cause of most community crises.",       col: C.green  },
@@ -384,7 +384,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 6 — Platform Overview ──────────────────────────────────────────────
+// ─── SLIDE 6 - Platform Overview ──────────────────────────────────────────────
 (function platform() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -450,7 +450,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
 
     e.features.forEach((f, j) => {
       sl.addText([
-        { text: "— ", options: { color: e.col, bold: true } },
+        { text: "• ", options: { color: e.col, bold: true } },
         { text: f,    options: { color: C.sub             } },
       ], {
         x: x + 0.18, y: 2.52 + j * 0.32, w: 2.55, h: 0.28,
@@ -460,7 +460,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 7 — Market Opportunity ────────────────────────────────────────────
+// ─── SLIDE 7 - Market Opportunity ────────────────────────────────────────────
 (function market() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -471,7 +471,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   // Three TAM cards
   const tam = [
     { val: "$30B+",  label: "GLOBAL AGRI-FINTECH TAM",     detail: "Global agricultural technology and parametric insurance market by 2028.",                          col: C.green  },
-    { val: "$10B+",  label: "PARAMETRIC INSURANCE TAM",    detail: "Africa's parametric insurance sector — fastest-growing insurance sub-segment on the continent.",  col: C.amber  },
+    { val: "$10B+",  label: "PARAMETRIC INSURANCE TAM",    detail: "Africa's parametric insurance sector - fastest-growing insurance sub-segment on the continent.",  col: C.amber  },
     { val: "36M+",   label: "DIRECT BENEFICIARIES",        detail: "Smallholder farmers in Nigeria eligible for parametric crop insurance and community risk alerts.", col: C.blue   },
   ];
 
@@ -538,7 +538,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 8 — Business Model ─────────────────────────────────────────────────
+// ─── SLIDE 8 - Business Model ─────────────────────────────────────────────────
 (function bizModel() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -611,13 +611,13 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 9 — Traction ───────────────────────────────────────────────────────
+// ─── SLIDE 9 - Traction ───────────────────────────────────────────────────────
 (function traction() {
   const sl = pres.addSlide();
   bgFill(sl);
 
   sectionLabel(sl, "TRACTION", 0.5, 0.35);
-  titleBlock(sl, "Built, deployed, and live — in a single sprint.", "PrimeLink is not a concept. It is a working product.", 0.5, 0.65, 9);
+  titleBlock(sl, "Built and deployed in a single sprint.", "The dashboard, API and mobile app are live today.", 0.5, 0.65, 9);
 
   const items = [
     { label: "Web dashboard deployed",    detail: "Live on GitHub Pages. React + Vite + Tailwind + Socket.io. Full community picker, sector gauges, crisis simulator, onboarding tour, export report.",                  col: C.green  },
@@ -625,7 +625,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
     { label: "Mobile app complete",       detail: "Expo React Native. SplashScreen, Dashboard, Alert Feed with filtering, React Navigation bottom tabs. LIVE / SIM data source transparency.",                           col: C.green  },
     { label: "Investor pitch document",   detail: "Standalone print-ready HTML pitch covering problem, solution, market, business model, traction, and $350K seed ask with full use-of-funds breakdown.",               col: C.green  },
     { label: "GitHub repository public",  detail: "Full open codebase under Jothankato05/primelink. Conventional commits, professional README, architecture diagram, API reference, deployment guide.",                  col: C.green  },
-    { label: "8 communities simulated",   detail: "Kano North, Ibadan Central, Maiduguri Metro, Jos North, Enugu East, Sokoto Central, Port Harcourt City, Abuja Municipal — all with distinct baseline risk profiles.", col: C.green  },
+    { label: "8 communities simulated",   detail: "Kano North, Ibadan Central, Maiduguri Metro, Jos North, Enugu East, Sokoto Central, Port Harcourt City, Abuja Municipal - all with distinct baseline risk profiles.", col: C.green  },
   ];
 
   items.forEach((it, i) => {
@@ -655,7 +655,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 10 — The Ask ───────────────────────────────────────────────────────
+// ─── SLIDE 10 - The Ask ───────────────────────────────────────────────────────
 (function ask() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -673,7 +673,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
     x: 0.7, y: 1.78, w: 3.9, h: 0.72,
     fontSize: 46, bold: true, color: C.green, fontFace: "Calibri", margin: 0,
   });
-  sl.addText("SEED FUNDING  —  12-MONTH RUNWAY", {
+  sl.addText("SEED FUNDING  ·  12-MONTH RUNWAY", {
     x: 0.7, y: 2.52, w: 3.9, h: 0.26,
     fontSize: 8.5, bold: true, color: C.sub, charSpacing: 1, fontFace: "Calibri", margin: 0,
   });
@@ -728,15 +728,15 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 11 — Team ──────────────────────────────────────────────────────────
+// ─── SLIDE 11 - Team ──────────────────────────────────────────────────────────
 (function team() {
   const sl = pres.addSlide();
   bgFill(sl);
 
   sectionLabel(sl, "THE TEAM", 0.5, 0.35);
-  titleBlock(sl, "Primers Corporation — Nigeria.", "A product and engineering team building sovereign intelligence infrastructure for African communities.", 0.5, 0.65, 9);
+  titleBlock(sl, "Primers Corporation, Nigeria.", "A product and engineering team building risk and safety systems for African communities.", 0.5, 0.65, 9);
 
-  // Team card — founder
+  // Team card - founder
   card(sl, 0.5, 1.72, 4.3, 2.8, C.cardMid);
   sl.addShape(pres.shapes.RECTANGLE, {
     x: 0.5, y: 1.72, w: 4.3, h: 0.05,
@@ -791,7 +791,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   ];
   seeks.forEach((s, i) => {
     sl.addText([
-      { text: "— ", options: { color: C.blue, bold: true } },
+      { text: "• ", options: { color: C.blue, bold: true } },
       { text: s,    options: { color: C.sub             } },
     ], {
       x: 5.28, y: 2.3 + i * 0.42, w: 4.1, h: 0.38,
@@ -800,7 +800,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
   });
 })();
 
-// ─── SLIDE 12 — Closing ───────────────────────────────────────────────────────
+// ─── SLIDE 12 - Closing ───────────────────────────────────────────────────────
 (function closing() {
   const sl = pres.addSlide();
   bgFill(sl);
@@ -863,7 +863,7 @@ function bigStat(slide, value, label, x, y, valueColor) {
     italic: true, margin: 0,
   });
 
-  sl.addText("PRIMERS CORPORATION  —  NIGERIA  —  2026", {
+  sl.addText("PRIMERS CORPORATION  ·  NIGERIA  ·  2026", {
     x: 1, y: 5.08, w: 8, h: 0.22,
     fontSize: 8, color: C.muted, charSpacing: 1.2, fontFace: "Calibri",
     bold: true, align: "center", margin: 0,

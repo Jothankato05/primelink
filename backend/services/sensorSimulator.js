@@ -2,7 +2,7 @@
  * PrimeLink Data Simulator
  * Simulates realistic score drift across 8 Nigerian communities.
  * Five sectors: health, agriculture, environment, finance, climate.
- * Zero IoT — all data sourced from field reports, weather APIs, clinic data.
+ * Zero IoT - all data sourced from field reports, weather APIs, clinic data.
  */
 
 import { detectAlerts, applyCrossCorrelation, compositeScore } from './riskEngine.js';
@@ -18,7 +18,7 @@ const COMMUNITIES = [
   { id: 8, name: 'Abuja Municipal', state: 'FCT',     population: 67_400, farms: 3_890, clinics: 16, lat: 9.0,  lng: 7.5  },
 ];
 
-// Per-community realistic baselines — matches frontend mockData.js
+// Per-community realistic baselines - matches frontend mockData.js
 const BASELINES = {
   1: { health: 74, agriculture: 65, environment: 70, finance: 58, climate: 72 },
   2: { health: 80, agriculture: 72, environment: 68, finance: 70, climate: 75 },

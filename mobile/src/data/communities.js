@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// PrimeLink — Community Data (citizen-facing mobile app)
+// PrimeLink - Community Data (citizen-facing mobile app)
 // Zero IoT. Five sectors: health, agriculture, environment, finance, climate.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -14,7 +14,7 @@ export const COMMUNITIES = [
   { id: 8, name: 'Abuja Municipal', state: 'FCT',     population: 67_400, farms: 3_890, clinics: 16 },
 ];
 
-// Five sectors — citizen-friendly labels and plain-language descriptions
+// Five sectors - citizen-friendly labels and plain-language descriptions
 export const SECTORS = [
   {
     key:   'health',
@@ -122,16 +122,16 @@ export function sectorMessage(sectorKey, score) {
   return sector.badMsg;
 }
 
-// Citizen-facing alerts — no IoT references
+// Citizen-facing alerts - no IoT references
 export const INITIAL_ALERTS = [
   {
     id: 1, type: 'amber', sector: 'environment',
-    text: 'Soil moisture declining in Kano North — 46% down to 38% over 48 hours. Farmers advised to irrigate early.',
+    text: 'Soil moisture in Kano North fell from 46% to 38% over 48 hours. Farmers advised to irrigate early.',
     time: '12m ago',
   },
   {
     id: 2, type: 'green', sector: 'finance',
-    text: 'Parametric insurance payout processed — ₦1.2M disbursed to 47 smallholder farmers in Kano North.',
+    text: 'Parametric insurance paid out ₦1.2M to 47 smallholder farmers in Kano North.',
     time: '1h ago',
   },
   {
@@ -146,7 +146,7 @@ export const INITIAL_ALERTS = [
   },
   {
     id: 5, type: 'red', sector: 'climate',
-    text: 'Drought risk elevated in Sokoto Central — rainfall is 40% below seasonal average. Water conservation advised.',
+    text: 'Drought risk elevated in Sokoto Central, with rainfall 40% below the seasonal average. Water conservation advised.',
     time: '4h ago',
   },
   {
@@ -166,7 +166,7 @@ export const INITIAL_ALERTS = [
   },
   {
     id: 9, type: 'green', sector: 'agriculture',
-    text: 'Harvest forecast for Enugu East is strong — above-average yield expected this season.',
+    text: 'Harvest forecast for Enugu East is strong, with an above-average yield expected this season.',
     time: '12h ago',
   },
   {

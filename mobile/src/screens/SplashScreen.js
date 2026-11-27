@@ -52,7 +52,7 @@ export default function SplashScreen({ onEnter }) {
 
         {/* Tagline description */}
         <Text style={styles.headline}>
-          Know your community's risk score — before it becomes a crisis.
+          Know your community's risk score before it becomes a crisis.
         </Text>
 
         {/* Sector cycling pill */}
@@ -66,8 +66,8 @@ export default function SplashScreen({ onEnter }) {
         {/* What it covers */}
         <Text style={styles.description}>
           PrimeLink scores your community across health, agriculture, environment,
-          finance, and climate — giving you one clear number that shows
-          how safe and resilient your community is right now.
+          finance and climate, and gives you one number that shows
+          how safe your community is right now.
         </Text>
 
         {/* Stats */}

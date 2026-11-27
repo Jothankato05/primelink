@@ -10,7 +10,7 @@ router.get('/', (req, res) => {
   res.json({ success: true, data: getRecentAlerts(limit) });
 });
 
-// GET /api/status  — overall system health snapshot
+// GET /api/status - overall system health snapshot
 router.get('/status', (req, res) => {
   const communities = getCommunities();
   const critical    = communities.filter(c => c.composite < 35);

@@ -1,4 +1,4 @@
-// AlertsScreen — citizen-facing alert feed
+// AlertsScreen - citizen-facing alert feed
 // Plain language, no IoT references, actionable messages
 import React, { useState, useEffect } from 'react';
 import {
@@ -18,7 +18,7 @@ const TYPE_CONFIG = {
   info:  { label: 'INFO',     color: '#60A5FA',     bg: 'rgba(59,130,246,0.07)', border: 'rgba(59,130,246,0.18)' },
 };
 
-// Citizen-friendly sector labels — no IoT
+// Citizen-friendly sector labels - no IoT
 const SECTOR_LABELS = {
   health:      '🏥 Health',
   agriculture: '🌾 Agriculture',

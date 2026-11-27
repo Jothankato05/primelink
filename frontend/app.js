@@ -41,7 +41,7 @@ function draw() {
     ];
     document.getElementById('secs').innerHTML=secs.map(s=>`<div class="sector"><div class="sec-row"><span class="sec-name">${s.e} ${s.n}</span><span class="sec-val">${s.v}</span></div><div class="sec-bar"><div class="sec-fill" style="width:${s.v}%"></div></div></div>`).join('');
 
-    let alts=['Soil moisture declining — 46% to 38%','Parametric insurance — ₦1.2M disbursed','Clinic at 68% capacity'];
+    let alts=['Soil moisture down from 46% to 38%','Parametric insurance: ₦1.2M disbursed','Clinic at 68% capacity'];
     document.getElementById('alts').innerHTML=alts.map((a,i)=>`<div class="alert ${i==1?'good':'critical'}">${a}<div class="alert-time">${i+1}h ago</div></div>`).join('');
 
     document.getElementById('stats').innerHTML=COMM.map((c,i)=>`<div class="stat"><div class="stat-val">${score(data[i])}</div><div class="stat-name">${c.name.split(' ')[0]}</div></div>`).join('');

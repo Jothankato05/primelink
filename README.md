@@ -2,7 +2,7 @@
 
 > **Live:** [primelink.primersgroup.ng](https://primelink.primersgroup.ng) · A [Primers Group](https://primersgroup.ng) product
 
-**Community Risk Intelligence Network** — real-time cross-sector monitoring for Nigerian communities, built by Primers Group.
+**Community Risk Intelligence Network**: real-time cross-sector monitoring for Nigerian communities, built by Primers Group.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-jothankato05.github.io%2Fprimelink-00C896?style=flat-square)](https://jothankato05.github.io/primelink/)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
@@ -18,7 +18,7 @@ By the time a crisis is visible to decision-makers, it is already cascading acro
 
 ## The Solution
 
-PrimeLink is a real-time intelligence platform that monitors five risk sectors — **Environment, Agriculture, Health, Finance, and IoT** — for each community simultaneously. It applies cross-sector correlation models to detect multi-dimensional crises early, then triggers automated responses: insurance payouts, agency notifications, and resource deployment — without waiting for human triage.
+PrimeLink is a real-time intelligence platform that monitors five risk sectors - **Environment, Agriculture, Health, Finance, and IoT** - for each community simultaneously. It applies cross-sector correlation models to detect multi-dimensional crises early, then triggers automated responses: insurance payouts, agency notifications, and resource deployment - without waiting for human triage.
 
 **One sensor reading becomes a five-sector response in under 30 seconds.**
 
@@ -33,7 +33,7 @@ PrimeLink is a real-time intelligence platform that monitors five risk sectors �
 | Parametric insurance engine | Finance score below threshold triggers immediate insurance disbursement with no claims process |
 | Live alert feed | Sector-specific alerts classified as informational, elevated, or critical, distributed to subscribed agencies |
 | IoT sensor network | 127 simulated field sensors across 8 Nigerian communities; live Socket.io data stream |
-| Crisis simulation | Three scenario replays — Drought, Flood, Disease Outbreak — each demonstrating full automated response |
+| Crisis simulation | Three scenario replays - Drought, Flood, Disease Outbreak - each demonstrating full automated response |
 | Community risk map | Geographic overview of all monitored communities, colour-coded by composite risk level |
 | Export report | Generates a signed HTML risk report downloadable per community |
 | Onboarding tour | Six-step guided walkthrough of platform capabilities |
@@ -173,7 +173,7 @@ Scan the QR code with Expo Go on Android or iOS.
 
 ## Deployment
 
-### Frontend — GitHub Pages
+### Frontend - GitHub Pages
 
 ```bash
 cd frontend
@@ -182,7 +182,7 @@ npm run deploy
 
 Deploys to `https://jothankato05.github.io/primelink/`
 
-### Backend — Render
+### Backend - Render
 
 1. Create a new Web Service on [render.com](https://render.com)
 2. Connect `Jothankato05/primelink` repository
@@ -229,9 +229,9 @@ PrimeLink sits at the intersection of these markets. No existing platform connec
 
 ## Team
 
-**Primers Corporation** — Nigeria
+**Primers Corporation** - Nigeria
 
-- **Jerry** — Founder, product and engineering
+- **Jerry** - Founder, product and engineering
 - Building SecureLink (emergency SOS platform) and PrimeLink (community intelligence)
 - Focused on sovereign technology for Nigeria and the African continent
 
@@ -239,7 +239,7 @@ PrimeLink sits at the intersection of these markets. No existing platform connec
 
 ## License
 
-MIT License — see [LICENSE](LICENSE)
+MIT License - see [LICENSE](LICENSE)
 
 ---
 

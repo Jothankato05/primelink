@@ -1,4 +1,4 @@
-// HomeScreen — citizen-facing community risk overview
+// HomeScreen - citizen-facing community risk overview
 // Shows: composite score, what it means, 5 sector bars with plain explanations
 import React, { useState, useEffect } from 'react';
 import {

@@ -1,7 +1,7 @@
 /**
  * PrimeLink Risk Engine
  * Cross-sector correlation, composite scoring, alert generation
- * Zero IoT — five sectors: health, agriculture, environment, finance, climate
+ * Zero IoT - five sectors: health, agriculture, environment, finance, climate
  */
 
 const SECTORS = ['health', 'agriculture', 'environment', 'finance', 'climate'];
@@ -18,27 +18,27 @@ const SECTOR_CORRELATIONS = {
 const ALERT_TEMPLATES = {
   health: {
     drop:     [
-      'Clinic utilisation rising in {zone} — capacity approaching 80%',
+      'Clinic utilisation rising in {zone}; capacity approaching 80%',
       'Elevated fever cases reported across {zone} wards',
-      'Malnutrition indicators trending upward — {zone}',
+      'Malnutrition indicators trending upward in {zone}',
     ],
     rise:     [
       'Clinic capacity normalising in {zone}',
-      'Community health index recovering — {zone}',
+      'Community health index recovering in {zone}',
     ],
     critical: [
       'HEALTH CRITICAL: Clinic overflow imminent in {zone}',
-      'ALERT: Outbreak pattern detected across {zone} — urgent response needed',
+      'ALERT: Outbreak pattern detected across {zone}. Urgent response needed',
     ],
   },
   agriculture: {
     drop:     [
       'Crop stress indicators rising in {zone} farms',
-      'Vegetation index declining — potential yield impact in {zone}',
+      'Vegetation index declining; possible yield impact in {zone}',
       'Pest or disease markers detected in {zone} farm clusters',
     ],
     rise:     [
-      'Crop health recovering in {zone} — field conditions improving',
+      'Crop health recovering in {zone} as field conditions improve',
       'Harvest forecast revised upward for {zone}',
     ],
     critical: [
@@ -48,12 +48,12 @@ const ALERT_TEMPLATES = {
   },
   environment: {
     drop:     [
-      'Soil moisture declining in {zone} — 46% to 38% over 48 hours',
-      'Air quality index deteriorating — PM2.5 elevated in {zone}',
+      'Soil moisture in {zone} fell from 46% to 38% over 48 hours',
+      'Air quality deteriorating; PM2.5 elevated in {zone}',
       'Water table levels dropping below seasonal average in {zone}',
     ],
     rise:     [
-      'Soil conditions improving in {zone} — moisture normalising',
+      'Soil conditions improving in {zone} as moisture normalises',
       'Air quality index recovering in {zone}',
     ],
     critical: [
@@ -69,26 +69,26 @@ const ALERT_TEMPLATES = {
     ],
     rise:     [
       'Financial resilience recovering in {zone}',
-      'Loan repayment rates improving — parametric cover active',
+      'Loan repayment rates improving; parametric cover active',
     ],
     critical: [
-      'FINANCE CRITICAL: Mass default risk in {zone} — intervention required',
+      'FINANCE CRITICAL: Mass default risk in {zone}. Intervention required',
       'ALERT: Parametric insurance trigger threshold approaching in {zone}',
     ],
   },
   climate: {
     drop:     [
-      'Rainfall 30% below seasonal average in {zone} — drought watch active',
-      'Dry conditions persisting — water conservation advised in {zone}',
+      'Rainfall 30% below seasonal average in {zone}; drought watch active',
+      'Dry conditions persisting; water conservation advised in {zone}',
       'Temperature deviation above normal for {zone}',
     ],
     rise:     [
-      'Rainfall recovering in {zone} — seasonal norms approaching',
+      'Rainfall in {zone} recovering towards seasonal norms',
       'Climate conditions normalising across {zone}',
     ],
     critical: [
-      'CLIMATE CRITICAL: Drought risk elevated in {zone} — immediate water conservation required',
-      'ALERT: Rainfall 50%+ below average in {zone} — emergency response advised',
+      'CLIMATE CRITICAL: Drought risk elevated in {zone}. Conserve water now',
+      'ALERT: Rainfall 50%+ below average in {zone}. Emergency response advised',
     ],
   },
 };
